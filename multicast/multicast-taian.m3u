@@ -1,4 +1,4 @@
-#EXTM3U url-tvg="https://raw.githubusercontent.com/plsy1/epg/main/e/seven-days.xml.gz" 
+#EXTM3U url-tvg="https://raw.githubusercontent.com/plsy1/epg/main/e/seven-days.xml.gz"
 #EXTINF:-1 tvg-name="CCTV1" group-title="央视频道" tvg-logo="https://fastly.jsdelivr.net/gh/plsy1/iptv@master/logo/CCTV1.png" , CCTV1
 http://192.168.0.1:5140/rtp/239.253.240.77:8000?fcc=124.132.240.66:15970
 #EXTINF:-1 tvg-name="CCTV2" group-title="央视频道" tvg-logo="https://fastly.jsdelivr.net/gh/plsy1/iptv@master/logo/CCTV2.png" , CCTV2
@@ -9,6 +9,8 @@ http://192.168.0.1:5140/rtp/239.253.240.191:8000?fcc=124.132.240.66:15970
 http://192.168.0.1:5140/rtp/239.253.240.111:8000?fcc=124.132.240.66:15970
 #EXTINF:-1 tvg-name="CCTV4欧洲" group-title="央视频道" tvg-logo="https://fastly.jsdelivr.net/gh/plsy1/iptv@master/logo/CCTV4欧洲.png" , CCTV4欧洲
 http://192.168.0.1:5140/rtp/239.253.240.186:8000?fcc=124.132.240.66:15970
+#EXTINF:-1 tvg-name="CCTV4美洲" group-title="央视频道" tvg-logo="https://fastly.jsdelivr.net/gh/plsy1/iptv@master/logo/CCTV4美洲.png" , CCTV4美洲
+http://192.168.0.1:5140/rtp/239.253.240.187:8000?fcc=124.132.240.66:15970
 #EXTINF:-1 tvg-name="CCTV5" group-title="央视频道" tvg-logo="https://fastly.jsdelivr.net/gh/plsy1/iptv@master/logo/CCTV5.png" , CCTV5
 http://192.168.0.1:5140/rtp/239.253.240.192:8000?fcc=124.132.240.66:15970
 #EXTINF:-1 tvg-name="CCTV5+" group-title="央视频道" tvg-logo="https://fastly.jsdelivr.net/gh/plsy1/iptv@master/logo/CCTV5+.png" , CCTV5+
@@ -33,32 +35,14 @@ http://192.168.0.1:5140/rtp/239.253.240.175:8000?fcc=124.132.240.66:15970
 http://192.168.0.1:5140/rtp/239.253.240.236:8000?fcc=124.132.240.66:15970
 #EXTINF:-1 tvg-name="CCTV15" group-title="央视频道" tvg-logo="https://fastly.jsdelivr.net/gh/plsy1/iptv@master/logo/CCTV15.png" , CCTV15
 http://192.168.0.1:5140/rtp/239.253.240.170:8000?fcc=124.132.240.66:15970
+#EXTINF:-1 tvg-name="CCTV16" group-title="央视频道" tvg-logo="https://fastly.jsdelivr.net/gh/plsy1/iptv@master/logo/CCTV16.png" , CCTV16
+http://192.168.0.1:5140/rtp/239.253.240.155:8000?fcc=124.132.240.66:15970
 #EXTINF:-1 tvg-name="CCTV17" group-title="央视频道" tvg-logo="https://fastly.jsdelivr.net/gh/plsy1/iptv@master/logo/CCTV17.png" , CCTV17
 http://192.168.0.1:5140/rtp/239.253.240.168:8000?fcc=124.132.240.66:15970
 #EXTINF:-1 tvg-name="CCTV4K" group-title="央视频道" tvg-logo="https://fastly.jsdelivr.net/gh/plsy1/iptv@master/logo/CCTV4K.png" , CCTV4K
 http://192.168.0.1:5140/rtp/239.253.240.122:8000?fcc=124.132.240.66:15970
-#EXTINF:-1 tvg-name="山东卫视4K" group-title="山东频道" tvg-logo="https://fastly.jsdelivr.net/gh/plsy1/iptv@master/logo/山东卫视4K.png" , 山东卫视4K
+#EXTINF:-1 tvg-name="山东卫视" group-title="卫视频道" tvg-logo="https://fastly.jsdelivr.net/gh/plsy1/iptv@master/logo/山东卫视.png" , 山东卫视
 http://192.168.0.1:5140/rtp/239.253.240.172:8000?fcc=124.132.240.66:15970
-#EXTINF:-1 tvg-name="江苏卫视4K" group-title="卫视频道" tvg-logo="https://fastly.jsdelivr.net/gh/plsy1/iptv@master/logo/江苏卫视4K.png" , 江苏卫视4K
-http://192.168.0.1:5140/rtp/239.253.240.133:8000?fcc=124.132.240.66:15970
-#EXTINF:-1 tvg-name="湖南卫视4K" group-title="卫视频道" tvg-logo="https://fastly.jsdelivr.net/gh/plsy1/iptv@master/logo/湖南卫视4K.png" , 湖南卫视4K
-http://192.168.0.1:5140/rtp/239.253.240.28:8000?fcc=124.132.240.66:15970
-#EXTINF:-1 tvg-name="浙江卫视4K" group-title="卫视频道" tvg-logo="https://fastly.jsdelivr.net/gh/plsy1/iptv@master/logo/浙江卫视4K.png" , 浙江卫视4K
-http://192.168.0.1:5140/rtp/239.253.240.27:8000?fcc=124.132.240.66:15970
-#EXTINF:-1 tvg-name="东方卫视4K" group-title="卫视频道" tvg-logo="https://fastly.jsdelivr.net/gh/plsy1/iptv@master/logo/东方卫视4K.png" , 东方卫视4K
-http://192.168.0.1:5140/rtp/239.253.240.176:8000?fcc=124.132.240.66:15970
-#EXTINF:-1 tvg-name="四川卫视4K" group-title="卫视频道" tvg-logo="https://fastly.jsdelivr.net/gh/plsy1/iptv@master/logo/四川卫视4K.png" , 四川卫视4K
-http://192.168.0.1:5140/rtp/239.253.240.123:8000?fcc=124.132.240.66:15970
-#EXTINF:-1 tvg-name="北京卫视4K" group-title="卫视频道" tvg-logo="https://fastly.jsdelivr.net/gh/plsy1/iptv@master/logo/北京卫视4K.png" , 北京卫视4K
-http://192.168.0.1:5140/rtp/239.253.240.200:8000?fcc=124.132.240.66:15970
-#EXTINF:-1 tvg-name="深圳卫视4K" group-title="卫视频道" tvg-logo="https://fastly.jsdelivr.net/gh/plsy1/iptv@master/logo/深圳卫视4K.png" , 深圳卫视4K
-http://192.168.0.1:5140/rtp/239.253.240.61:8000?fcc=124.132.240.66:15970
-#EXTINF:-1 tvg-name="广东卫视4K" group-title="卫视频道" tvg-logo="https://fastly.jsdelivr.net/gh/plsy1/iptv@master/logo/广东卫视4K.png" , 广东卫视4K
-http://192.168.0.1:5140/rtp/239.253.240.108:8000?fcc=124.132.240.66:15970
-#EXTINF:-1 tvg-name="爱上4K测试体验" group-title="其他频道" tvg-logo="https://fastly.jsdelivr.net/gh/plsy1/iptv@master/logo/爱上4K测试体验.png" , 爱上4K测试体验
-http://192.168.0.1:5140/rtp/239.253.240.102:8000?fcc=124.132.240.66:15970
-#EXTINF:-1 tvg-name="山东卫视" group-title="山东频道" tvg-logo="https://fastly.jsdelivr.net/gh/plsy1/iptv@master/logo/山东卫视.png" , 山东卫视
-http://192.168.0.1:5140/rtp/239.253.240.78:8000?fcc=124.132.240.66:15970
 #EXTINF:-1 tvg-name="齐鲁频道" group-title="山东频道" tvg-logo="https://fastly.jsdelivr.net/gh/plsy1/iptv@master/logo/齐鲁频道.png" , 齐鲁频道
 http://192.168.0.1:5140/rtp/239.253.240.114:8000?fcc=124.132.240.66:15970
 #EXTINF:-1 tvg-name="山东文旅" group-title="山东频道" tvg-logo="https://fastly.jsdelivr.net/gh/plsy1/iptv@master/logo/山东文旅.png" , 山东文旅
@@ -75,7 +59,7 @@ http://192.168.0.1:5140/rtp/239.253.240.23:8000?fcc=124.132.240.66:15970
 http://192.168.0.1:5140/rtp/239.253.240.24:8000?fcc=124.132.240.66:15970
 #EXTINF:-1 tvg-name="山东少儿" group-title="山东频道" tvg-logo="https://fastly.jsdelivr.net/gh/plsy1/iptv@master/logo/山东少儿.png" , 山东少儿
 http://192.168.0.1:5140/rtp/239.253.240.25:8000?fcc=124.132.240.66:15970
-#EXTINF:-1 tvg-name="山东教育" group-title="山东频道" tvg-logo="https://fastly.jsdelivr.net/gh/plsy1/iptv@master/logo/山东教育.png" , 山东教育
+#EXTINF:-1 tvg-name="山东教育" group-title="卫视频道" tvg-logo="https://fastly.jsdelivr.net/gh/plsy1/iptv@master/logo/山东教育.png" , 山东教育
 http://192.168.0.1:5140/rtp/239.253.240.59:8000?fcc=124.132.240.66:15970
 #EXTINF:-1 tvg-name="山东经济广播" group-title="山东频道" tvg-logo="https://fastly.jsdelivr.net/gh/plsy1/iptv@master/logo/山东经济广播.png" , 山东经济广播
 http://192.168.0.1:5140/rtp/239.253.240.166:8000?fcc=124.132.240.66:15970
@@ -101,18 +85,32 @@ http://192.168.0.1:5140/rtp/239.253.240.251:8000?fcc=124.132.240.66:15970
 http://192.168.0.1:5140/rtp/239.253.240.252:8000?fcc=124.132.240.66:15970
 #EXTINF:-1 tvg-name="泰安经济生活" group-title="山东频道", 泰安经济生活
 http://192.168.0.1:5140/rtp/239.253.240.253:8000?fcc=124.132.240.66:15970
+#EXTINF:-1 tvg-name="CHC家庭影院" group-title="其他频道" tvg-logo="https://fastly.jsdelivr.net/gh/plsy1/iptv@master/logo/CHC家庭影院.png" , CHC家庭影院
+http://192.168.0.1:5140/rtp/239.253.240.152:8000?fcc=124.132.240.66:15970
+#EXTINF:-1 tvg-name="CHC动作电影" group-title="其他频道" tvg-logo="https://fastly.jsdelivr.net/gh/plsy1/iptv@master/logo/CHC动作电影.png" , CHC动作电影
+http://192.168.0.1:5140/rtp/239.253.240.153:8000?fcc=124.132.240.66:15970
+#EXTINF:-1 tvg-name="CHC影迷电影" group-title="其他频道" tvg-logo="https://fastly.jsdelivr.net/gh/plsy1/iptv@master/logo/CHC影迷电影.png" , CHC影迷电影
+http://192.168.0.1:5140/rtp/239.253.240.154:8000?fcc=124.132.240.66:15970
+#EXTINF:-1 tvg-name="CGTN" group-title="央视频道" tvg-logo="https://fastly.jsdelivr.net/gh/plsy1/iptv@master/logo/CGTN.png" , CGTN
+http://192.168.0.1:5140/rtp/239.253.240.189:8000?fcc=124.132.240.66:15970
+#EXTINF:-1 tvg-name="CGTN纪录" group-title="央视频道" tvg-logo="https://fastly.jsdelivr.net/gh/plsy1/iptv@master/logo/CGTN纪录.png" , CGTN纪录
+http://192.168.0.1:5140/rtp/239.253.240.188:8000?fcc=124.132.240.66:15970
 #EXTINF:-1 tvg-name="CGTN西语" group-title="央视频道" tvg-logo="https://fastly.jsdelivr.net/gh/plsy1/iptv@master/logo/CGTN西语.png" , CGTN西语
 http://192.168.0.1:5140/rtp/239.253.240.182:8000?fcc=124.132.240.66:15970
+#EXTINF:-1 tvg-name="CGTN法语" group-title="央视频道" tvg-logo="https://fastly.jsdelivr.net/gh/plsy1/iptv@master/logo/CGTN法语.png" , CGTN法语
+http://192.168.0.1:5140/rtp/239.253.240.183:8000?fcc=124.132.240.66:15970
 #EXTINF:-1 tvg-name="CGTN阿语" group-title="央视频道" tvg-logo="https://fastly.jsdelivr.net/gh/plsy1/iptv@master/logo/CGTN阿语.png" , CGTN阿语
 http://192.168.0.1:5140/rtp/239.253.240.184:8000?fcc=124.132.240.66:15970
+#EXTINF:-1 tvg-name="CGTN俄语" group-title="央视频道" tvg-logo="https://fastly.jsdelivr.net/gh/plsy1/iptv@master/logo/CGTN俄语.png" , CGTN俄语
+http://192.168.0.1:5140/rtp/239.253.240.185:8000?fcc=124.132.240.66:15970
 #EXTINF:-1 tvg-name="北京卫视" group-title="卫视频道" tvg-logo="https://fastly.jsdelivr.net/gh/plsy1/iptv@master/logo/北京卫视.png" , 北京卫视
-http://192.168.0.1:5140/rtp/239.253.240.85:8000?fcc=124.132.240.66:15970
+http://192.168.0.1:5140/rtp/239.253.240.200:8000?fcc=124.132.240.66:15970
 #EXTINF:-1 tvg-name="北京纪实科教" group-title="其他频道" tvg-logo="https://fastly.jsdelivr.net/gh/plsy1/iptv@master/logo/北京纪实科教.png" , 北京纪实科教
 http://192.168.0.1:5140/rtp/239.253.240.165:8000?fcc=124.132.240.66:15970
 #EXTINF:-1 tvg-name="卡酷少儿" group-title="其他频道" tvg-logo="https://fastly.jsdelivr.net/gh/plsy1/iptv@master/logo/卡酷少儿.png" , 卡酷少儿
 http://192.168.0.1:5140/rtp/239.253.240.66:8000?fcc=124.132.240.66:15970
 #EXTINF:-1 tvg-name="湖南卫视" group-title="卫视频道" tvg-logo="https://fastly.jsdelivr.net/gh/plsy1/iptv@master/logo/湖南卫视.png" , 湖南卫视
-http://192.168.0.1:5140/rtp/239.253.240.82:8000?fcc=124.132.240.66:15970
+http://192.168.0.1:5140/rtp/239.253.240.28:8000?fcc=124.132.240.66:15970
 #EXTINF:-1 tvg-name="金鹰纪实" group-title="其他频道" tvg-logo="https://fastly.jsdelivr.net/gh/plsy1/iptv@master/logo/金鹰纪实.png" , 金鹰纪实
 http://192.168.0.1:5140/rtp/239.253.240.103:8000?fcc=124.132.240.66:15970
 #EXTINF:-1 tvg-name="快乐垂钓" group-title="其他频道" tvg-logo="https://fastly.jsdelivr.net/gh/plsy1/iptv@master/logo/快乐垂钓.png" , 快乐垂钓
@@ -128,11 +126,11 @@ http://192.168.0.1:5140/rtp/239.253.240.140:8000?fcc=124.132.240.66:15970
 #EXTINF:-1 tvg-name="文物宝库" group-title="其他频道" tvg-logo="https://fastly.jsdelivr.net/gh/plsy1/iptv@master/logo/文物宝库.png" , 文物宝库
 http://192.168.0.1:5140/rtp/239.253.240.141:8000?fcc=124.132.240.66:15970
 #EXTINF:-1 tvg-name="浙江卫视" group-title="卫视频道" tvg-logo="https://fastly.jsdelivr.net/gh/plsy1/iptv@master/logo/浙江卫视.png" , 浙江卫视
-http://192.168.0.1:5140/rtp/239.253.240.84:8000?fcc=124.132.240.66:15970
+http://192.168.0.1:5140/rtp/239.253.240.27:8000?fcc=124.132.240.66:15970
 #EXTINF:-1 tvg-name="东方卫视" group-title="卫视频道" tvg-logo="https://fastly.jsdelivr.net/gh/plsy1/iptv@master/logo/东方卫视.png" , 东方卫视
-http://192.168.0.1:5140/rtp/239.253.240.86:8000?fcc=124.132.240.66:15970
+http://192.168.0.1:5140/rtp/239.253.240.176:8000?fcc=124.132.240.66:15970
 #EXTINF:-1 tvg-name="江苏卫视" group-title="卫视频道" tvg-logo="https://fastly.jsdelivr.net/gh/plsy1/iptv@master/logo/江苏卫视.png" , 江苏卫视
-http://192.168.0.1:5140/rtp/239.253.240.83:8000?fcc=124.132.240.66:15970
+http://192.168.0.1:5140/rtp/239.253.240.133:8000?fcc=124.132.240.66:15970
 #EXTINF:-1 tvg-name="安徽卫视" group-title="卫视频道" tvg-logo="https://fastly.jsdelivr.net/gh/plsy1/iptv@master/logo/安徽卫视.png" , 安徽卫视
 http://192.168.0.1:5140/rtp/239.253.240.87:8000?fcc=124.132.240.66:15970
 #EXTINF:-1 tvg-name="天津卫视" group-title="卫视频道" tvg-logo="https://fastly.jsdelivr.net/gh/plsy1/iptv@master/logo/天津卫视.png" , 天津卫视
@@ -140,13 +138,13 @@ http://192.168.0.1:5140/rtp/239.253.240.89:8000?fcc=124.132.240.66:15970
 #EXTINF:-1 tvg-name="辽宁卫视" group-title="卫视频道" tvg-logo="https://fastly.jsdelivr.net/gh/plsy1/iptv@master/logo/辽宁卫视.png" , 辽宁卫视
 http://192.168.0.1:5140/rtp/239.253.240.92:8000?fcc=124.132.240.66:15970
 #EXTINF:-1 tvg-name="深圳卫视" group-title="卫视频道" tvg-logo="https://fastly.jsdelivr.net/gh/plsy1/iptv@master/logo/深圳卫视.png" , 深圳卫视
-http://192.168.0.1:5140/rtp/239.253.240.91:8000?fcc=124.132.240.66:15970
+http://192.168.0.1:5140/rtp/239.253.240.61:8000?fcc=124.132.240.66:15970
 #EXTINF:-1 tvg-name="东南卫视" group-title="卫视频道" tvg-logo="https://fastly.jsdelivr.net/gh/plsy1/iptv@master/logo/东南卫视.png" , 东南卫视
 http://192.168.0.1:5140/rtp/239.253.240.105:8000?fcc=124.132.240.66:15970
 #EXTINF:-1 tvg-name="湖北卫视" group-title="卫视频道" tvg-logo="https://fastly.jsdelivr.net/gh/plsy1/iptv@master/logo/湖北卫视.png" , 湖北卫视
 http://192.168.0.1:5140/rtp/239.253.240.88:8000?fcc=124.132.240.66:15970
 #EXTINF:-1 tvg-name="广东卫视" group-title="卫视频道" tvg-logo="https://fastly.jsdelivr.net/gh/plsy1/iptv@master/logo/广东卫视.png" , 广东卫视
-http://192.168.0.1:5140/rtp/239.253.240.90:8000?fcc=124.132.240.66:15970
+http://192.168.0.1:5140/rtp/239.253.240.108:8000?fcc=124.132.240.66:15970
 #EXTINF:-1 tvg-name="黑龙江卫视" group-title="卫视频道" tvg-logo="https://fastly.jsdelivr.net/gh/plsy1/iptv@master/logo/黑龙江卫视.png" , 黑龙江卫视
 http://192.168.0.1:5140/rtp/239.253.240.93:8000?fcc=124.132.240.66:15970
 #EXTINF:-1 tvg-name="贵州卫视" group-title="卫视频道" tvg-logo="https://fastly.jsdelivr.net/gh/plsy1/iptv@master/logo/贵州卫视.png" , 贵州卫视
@@ -158,7 +156,7 @@ http://192.168.0.1:5140/rtp/239.253.240.38:8000?fcc=124.132.240.66:15970
 #EXTINF:-1 tvg-name="海南卫视" group-title="卫视频道" tvg-logo="https://fastly.jsdelivr.net/gh/plsy1/iptv@master/logo/海南卫视.png" , 海南卫视
 http://192.168.0.1:5140/rtp/239.253.240.179:8000?fcc=124.132.240.66:15970
 #EXTINF:-1 tvg-name="四川卫视" group-title="卫视频道" tvg-logo="https://fastly.jsdelivr.net/gh/plsy1/iptv@master/logo/四川卫视.png" , 四川卫视
-http://192.168.0.1:5140/rtp/239.253.240.180:8000?fcc=124.132.240.66:15970
+http://192.168.0.1:5140/rtp/239.253.240.123:8000?fcc=124.132.240.66:15970
 #EXTINF:-1 tvg-name="江西卫视" group-title="卫视频道" tvg-logo="https://fastly.jsdelivr.net/gh/plsy1/iptv@master/logo/江西卫视.png" , 江西卫视
 http://192.168.0.1:5140/rtp/239.253.240.47:8000?fcc=124.132.240.66:15970
 #EXTINF:-1 tvg-name="广西卫视" group-title="卫视频道" tvg-logo="https://fastly.jsdelivr.net/gh/plsy1/iptv@master/logo/广西卫视.png" , 广西卫视
@@ -199,14 +197,20 @@ http://192.168.0.1:5140/rtp/239.253.240.110:8000?fcc=124.132.240.66:15970
 http://192.168.0.1:5140/rtp/239.253.240.107:8000?fcc=124.132.240.66:15970
 #EXTINF:-1 tvg-name="中国教育4" group-title="其他频道" tvg-logo="https://fastly.jsdelivr.net/gh/plsy1/iptv@master/logo/中国教育4.png" , 中国教育4
 http://192.168.0.1:5140/rtp/239.253.240.116:8000?fcc=124.132.240.66:15970
+#EXTINF:-1 tvg-name="爱上4K" group-title="其他频道" tvg-logo="https://fastly.jsdelivr.net/gh/plsy1/iptv@master/logo/爱上4K.png" , 爱上4K
+http://192.168.0.1:5140/rtp/239.253.240.102:8000?fcc=124.132.240.66:15970
 #EXTINF:-1 tvg-name="四海钓鱼" group-title="其他频道" tvg-logo="https://fastly.jsdelivr.net/gh/plsy1/iptv@master/logo/四海钓鱼.png" , 四海钓鱼
 http://192.168.0.1:5140/rtp/239.253.240.118:8000?fcc=124.132.240.66:15970
 #EXTINF:-1 tvg-name="汽摩" group-title="其他频道" tvg-logo="https://fastly.jsdelivr.net/gh/plsy1/iptv@master/logo/汽摩.png" , 汽摩
 http://192.168.0.1:5140/rtp/239.253.240.161:8000?fcc=124.132.240.66:15970
 #EXTINF:-1 tvg-name="中国交通" group-title="其他频道" tvg-logo="https://fastly.jsdelivr.net/gh/plsy1/iptv@master/logo/中国交通.png" , 中国交通
 http://192.168.0.1:5140/rtp/239.253.240.177:8000?fcc=124.132.240.66:15970
+#EXTINF:-1 tvg-name="动漫秀场" group-title="其他频道" tvg-logo="https://fastly.jsdelivr.net/gh/plsy1/iptv@master/logo/动漫秀场.png" , 动漫秀场
+http://192.168.0.1:5140/rtp/239.253.240.115:8000?fcc=124.132.240.66:15970
 #EXTINF:-1 tvg-name="金色学堂" group-title="其他频道" tvg-logo="https://fastly.jsdelivr.net/gh/plsy1/iptv@master/logo/金色学堂.png" , 金色学堂
 http://192.168.0.1:5140/rtp/239.253.240.101:8000?fcc=124.132.240.66:15970
+#EXTINF:-1 tvg-name="生活时尚" group-title="其他频道" tvg-logo="https://fastly.jsdelivr.net/gh/plsy1/iptv@master/logo/生活时尚.png" , 生活时尚
+http://192.168.0.1:5140/rtp/239.253.240.99:8000?fcc=124.132.240.66:15970
 #EXTINF:-1 tvg-name="都市剧场" group-title="其他频道" tvg-logo="https://fastly.jsdelivr.net/gh/plsy1/iptv@master/logo/都市剧场.png" , 都市剧场
 http://192.168.0.1:5140/rtp/239.253.240.98:8000?fcc=124.132.240.66:15970
 #EXTINF:-1 tvg-name="乐游" group-title="其他频道" tvg-logo="https://fastly.jsdelivr.net/gh/plsy1/iptv@master/logo/乐游.png" , 乐游
@@ -215,6 +219,8 @@ http://192.168.0.1:5140/rtp/239.253.240.97:8000?fcc=124.132.240.66:15970
 http://192.168.0.1:5140/rtp/239.253.240.96:8000?fcc=124.132.240.66:15970
 #EXTINF:-1 tvg-name="游戏风云" group-title="其他频道" tvg-logo="https://fastly.jsdelivr.net/gh/plsy1/iptv@master/logo/游戏风云.png" , 游戏风云
 http://192.168.0.1:5140/rtp/239.253.240.95:8000?fcc=124.132.240.66:15970
+#EXTINF:-1 tvg-name="东方财经" group-title="其他频道" tvg-logo="https://fastly.jsdelivr.net/gh/plsy1/iptv@master/logo/东方财经.png" , 东方财经
+http://192.168.0.1:5140/rtp/239.253.240.94:8000?fcc=124.132.240.66:15970
 #EXTINF:-1 tvg-name="精彩影视" group-title="其他频道" tvg-logo="https://fastly.jsdelivr.net/gh/plsy1/iptv@master/logo/精彩影视.png" , 精彩影视
 http://192.168.0.1:5140/rtp/239.253.240.142:8000?fcc=124.132.240.66:15970
 #EXTINF:-1 tvg-name="求索纪录" group-title="其他频道" tvg-logo="https://fastly.jsdelivr.net/gh/plsy1/iptv@master/logo/求索纪录.png" , 求索纪录
@@ -295,8 +301,6 @@ http://192.168.0.1:5140/rtp/239.253.240.109:8000?fcc=124.132.240.66:15970
 http://192.168.0.1:5140/rtp/239.253.240.225:8000?fcc=124.132.240.66:15970
 #EXTINF:-1 tvg-name="爱综艺" group-title="轮播频道" tvg-logo="https://fastly.jsdelivr.net/gh/plsy1/iptv@master/logo/爱综艺.png" , 爱综艺
 http://192.168.0.1:5140/rtp/239.253.240.129:8000?fcc=124.132.240.66:15970
-#EXTINF:-1 tvg-name="爱体育" group-title="轮播频道" tvg-logo="https://fastly.jsdelivr.net/gh/plsy1/iptv@master/logo/爱体育.png" , 爱体育
-http://192.168.0.1:5140/rtp/239.253.240.131:8000?fcc=124.132.240.66:15970
 #EXTINF:-1 tvg-name="爱电影" group-title="轮播频道" tvg-logo="https://fastly.jsdelivr.net/gh/plsy1/iptv@master/logo/爱电影.png" , 爱电影
 http://192.168.0.1:5140/rtp/239.253.240.128:8000?fcc=124.132.240.66:15970
 #EXTINF:-1 tvg-name="爱大剧" group-title="轮播频道" tvg-logo="https://fastly.jsdelivr.net/gh/plsy1/iptv@master/logo/爱大剧.png" , 爱大剧
@@ -307,6 +311,8 @@ http://192.168.0.1:5140/rtp/239.253.240.158:8000?fcc=124.132.240.66:15970
 http://192.168.0.1:5140/rtp/239.253.240.124:8000?fcc=124.132.240.66:15970
 #EXTINF:-1 tvg-name="书画" group-title="其他频道" tvg-logo="https://fastly.jsdelivr.net/gh/plsy1/iptv@master/logo/书画.png" , 书画
 http://192.168.0.1:5140/rtp/239.253.240.146:8000?fcc=124.132.240.66:15970
+#EXTINF:-1 tvg-name="环球旅游" group-title="其他频道" tvg-logo="https://fastly.jsdelivr.net/gh/plsy1/iptv@master/logo/环球旅游.png" , 环球旅游
+http://192.168.0.1:5140/rtp/239.253.240.71:8000?fcc=124.132.240.66:15970
 #EXTINF:-1 tvg-name="优优宝贝" group-title="其他频道" tvg-logo="https://fastly.jsdelivr.net/gh/plsy1/iptv@master/logo/优优宝贝.png" , 优优宝贝
 http://192.168.0.1:5140/rtp/239.253.240.72:8000?fcc=124.132.240.66:15970
 #EXTINF:-1 tvg-name="优漫卡通" group-title="其他频道" tvg-logo="https://fastly.jsdelivr.net/gh/plsy1/iptv@master/logo/优漫卡通.png" , 优漫卡通
